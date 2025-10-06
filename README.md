@@ -49,11 +49,14 @@ git checkout backend
 
 
 ### 2. Install Dependencies
+```bash
 composer install
-
+```
 
 ### 3. Create and Configure Environment File
+```bash
 cp .env.example .env
+```
 
 
 Update `.env` with your database and other configuration:
@@ -72,19 +75,27 @@ DB_PASSWORD=your_password
 
 
 ### 4. Generate Application Key
+```bash
 php artisan key:generate
+```
 
 
 ### 5. Run Migrations
+```bash
 php artisan migrate
+```
 
 
 ### 6. (Optional) Seed the Database
+```bash
 php artisan db:seed
+```
 
 
 ### 7. Start the Development Server
+```bash
 php artisan serve
+```
 
 
 Your backend API will now be running at:
