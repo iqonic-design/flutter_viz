@@ -18,7 +18,7 @@ dependencies:
   mobx: ^2.5.0
   flutter_mobx: ^2.3.0
   intl: ^0.20.2
-  flutter_treeview: ^1.0.7+1
+  flutter_treeview2: ^1.0.0+2
   animated_tree_view: ^2.3.0
   flutter_speed_dial: ^7.0.0
   reorderables: ^0.6.0
